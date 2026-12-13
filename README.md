@@ -1,6 +1,6 @@
 # Mohsen Eshagh Davatgar
 
-**🇮🇷 [نسخه فارسی رزومه](README_FA.md) | 🇬🇧 English Version (Current)**
+**🇮🇷 [نسخه فارسی رزومه](./README_FA) | 🇬🇧 English Version (Current)**
 
 **Senior Delphi Developer | .NET Developer | System Architect | Security & Reverse Engineering Specialist**
 
