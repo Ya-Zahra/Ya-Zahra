@@ -1,5 +1,7 @@
 # Mohsen Eshagh Davatgar
 
+**🇮🇷 [نسخه فارسی رزومه](README_FA.md) | 🇬🇧 English Version (Current)**
+
 **Senior Delphi Developer | .NET Developer | System Architect | Security & Reverse Engineering Specialist**
 
 📍 Isfahan, Iran
@@ -11,26 +13,70 @@
 
 ---
 
-## 👨‍💻 Professional Summary
+## 👨‍💻 About Me
 
 I am a senior software developer with over **25 years** of professional experience in Delphi programming. I have built my career on delivering complete, end-to-end software solutions — from requirements analysis and system architecture to implementation, testing, deployment, and long-term maintenance. My core expertise spans Delphi (Object Pascal) and the .NET ecosystem (ASP.NET Framework, VB.NET), with deep proficiency in SQL Server database design and administration. I have extensive hands-on experience maintaining and extending **database-driven Delphi applications using ADO and SQL Server**, and I use **FastReport** for reporting in these applications.
 
-From **2025 to 2026** (nearly two years), I independently completed the redesign and full-stack development of the **Sadid system** for the Isfahan Seminary — a large-scale administrative and educational platform — taking full ownership of the project from architecture to deployment during that period. I also manage self-hosted Gitea infrastructure for source code management.
+I began programming many years ago with the **C** language, which I taught myself and used to write my first programs. With the release of **Borland C**, I migrated to that environment. After some time, with the arrival of **C++Builder**, I moved to programming and building applications with it. Shortly afterward, I became acquainted with **Delphi**. **Delphi 4** was my first introduction to the world of Delphi, and I grew step by step with **Delphi 5, 6, and 7**, until I reached an exceptional level of maturity in **Delphi 7**. With this version, I wrote dozens of personal projects, and occasionally organizational and public ones, some of which are available on the web. Using Delphi 7, I wrote the library management and member admission software for the **Chaharbagh School library** of the Isfahan Seminary, which was later adapted with modifications for the **Zajan Rehnan library** as well.
 
-Beyond enterprise development, I have been an active contributor to the developer community since **2005**, publishing Delphi components and utilities on Torry's Delphi Pages, open-source projects on SourceForge, and Firefox extensions on Mozilla Add-ons. My open-source project **Hidden Capture** won the official **SourceForge Community Choice Award**, a badge granted to projects that reach **10,000+ downloads**. This reflects my long-standing commitment to building practical tools and sharing them with the community.
+My professional credibility was established well before any enterprise project, through more than two decades of continuous activity. I have been an active contributor to the developer community since **2005**. I published the open-source project **Hidden Capture**, which received the official **SourceForge Community Choice Award** and has over **10,000 downloads**. I released five Windows desktop applications with over **13,000 combined downloads on Softpedia**. I have maintained **20 years of continuous publishing** on Torry's Delphi Pages and Mozilla Add-ons.
 
-I also have hands-on experience in **browser extension development (JavaScript/WebExtensions)**, **reverse engineering of Android app store APIs**, and **Windows system-level security tooling**, which I have applied to build practical tools for downloading APK files directly from Iranian app marketplaces and for stealth monitoring of computer activity.
+Continuing this path, one of my important professional achievements was the **revival of the Sadid system** at the **Isfahan Seminary Management Center**. From **2025 to 2026** (nearly two years), I independently and completely revived and transformed this system, which had previously faced serious problems, **without any interruption in service delivery**. I also extensively upgraded the **Windows-based Delphi software of the Education Deputy** and integrated it with the Sadid system to a very large extent. During this period, I held full ownership of the Sadid project from architecture to deployment and also managed the self-hosted Gitea infrastructure.
+
+I also have hands-on experience in **browser extension development (JavaScript/WebExtensions)**, **reverse engineering of Android app store APIs**, and **Windows system-level security tooling**.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛤️ My Programming Journey
+
+- **C** — I began programming many years ago with the C language, which I taught myself and used to write my first programs.
+- **Borland C** — With the release of Borland C, I migrated to this environment and continued programming.
+- **C++Builder** — With the arrival of C++Builder, I moved to application development with it.
+- **Delphi 4** — This was my first introduction to the world of Delphi.
+- **Delphi 5 and 6** — I grew step by step with these versions.
+- **Delphi 7** — I reached an exceptional level of maturity in Delphi with this version and wrote dozens of personal, organizational, and public projects, some of which are available on the web.
+- **Library software for Chaharbagh School** — Using Delphi 7, I wrote the library management and member admission software for the Chaharbagh School library of the Isfahan Seminary, which was later adapted with modifications for the Zajan Rehnan library.
+- **Professional publishing** — Since 2005, I have published Delphi components and utilities on Torry's Delphi Pages, open-source projects on SourceForge, and Firefox extensions on Mozilla Add-ons.
+- **Enterprise systems** — From 2025 to 2026, I independently revived and transformed the Sadid system at the Isfahan Seminary Management Center and extensively integrated the Education Deputy's Delphi software with it.
+
+---
+
+## 🏆 My Key Achievements
+
+### Achievements Before Sadid
+
+- **SourceForge Community Choice Award** — My open-source project **Hidden Capture** received the official "Community Choice" badge, awarded to projects that reach **10,000+ downloads** on SourceForge.
+- **20 Years of Continuous Publishing** — From my first release on Torry's Delphi Pages in **2005** to Firefox extensions in **2021**, I have maintained a continuous presence in developer communities.
+- **13,000+ Combined Downloads on Softpedia** — My five published desktop applications have collectively reached over 13,000 downloads.
+- **25+ Years of Professional Delphi Experience** — I have built a career on more than two decades of continuous enterprise and desktop software development.
+- **Dozens of Delphi 7 Projects** — I wrote dozens of personal, organizational, and public projects with Delphi 7, including the Chaharbagh School library software (later adapted for the Zajan Rehnan library).
+
+### Revival of the Sadid System at Isfahan Seminary Management Center (One of My Important Achievements)
+
+**Period:** 2025 – 2026 (nearly two years) | **Role:** Sole developer and architect | **Link:** [sadid.esfhozeh.ir](https://sadid.esfhozeh.ir)
+
+The Sadid system is the primary administrative and educational platform of the **Isfahan Seminary Management Center**, covering a wide range of services — from student and school affairs to faculty and staff affairs. The system had previously faced serious problems in design, security, and capabilities. **I completely revived and transformed it into a modern, secure, and valuable platform.**
+
+**What I did:**
+
+- **Complete responsive redesign of over 90% of pages** — Correct display on mobile, tablet, and desktop, with no interruption in service delivery.
+- **Merged and redesigned multiple login pages** (schools, students) into a single unified, modern login page with intelligent user-type detection.
+- **Multi-layered security upgrade** — Password expiration policy for staff, password reset and forgot-password capability for school users and center staff, and improved authentication mechanisms.
+- **Dozens of new services** — Faculty attendance tracking, student employment records, criteria-based evaluation, and a complete integrated faculty portal (including teaching licenses, class registration records in Sadid, and deposited teaching fees).
+- **Extensive upgrade of the Education Deputy's Windows Delphi software** and **integration with the Sadid system** to a very large extent — including performance improvements, bug fixes, new features, and alignment with the Sadid architecture.
+
+**Technologies I used:** ASP.NET Framework and VB.NET (Sadid backend), Delphi (Education Deputy Windows software), SQL Server, self-hosted Gitea.
+
+---
+
+## 🛠️ My Technical Skills
 
 | Category | Technologies |
 |---|---|
-| **Primary Languages** | Delphi (Object Pascal), VB.NET, JavaScript |
+| **Primary Languages** | Delphi (Object Pascal), VB.NET, JavaScript, C |
 | **Frameworks / Platforms** | VCL, ASP.NET Framework, Firefox WebExtensions |
 | **Database & Reporting** | Microsoft SQL Server, ADO (ActiveX Data Objects), FastReport |
-| **Database-Driven Application Development** | Maintenance and extension of ADO/SQL Server desktop applications |
+| **System Integration** | Integration of Delphi desktop software with web platforms |
 | **Version Control / DevOps** | Git, Gitea (self-hosted deployment & administration) |
 | **Browser Extension Development** | JavaScript, WebExtensions API, cross-browser extension architecture |
 | **Security & Reverse Engineering** | API reverse engineering, network traffic analysis, stealth monitoring, Windows system programming |
@@ -40,147 +86,135 @@ I also have hands-on experience in **browser extension development (JavaScript/W
 
 ---
 
-## 💼 Professional Experience
+## 💼 My Professional Experience
 
-### Senior Delphi Developer & Sole System Architect
-**Isfahan Seminary (Hawza) — Sadid System** | `2025 – 2026 (nearly two years)`
+### Senior Delphi Developer & Sole System Architect — Sadid System Revival
+**Isfahan Seminary Management Center** | `2025 – 2026 (nearly two years)`
 
-- From 2025 to 2026 (nearly two years), I **independently** completed the redesign and rebuild of the Sadid administrative system ([sadid.esfhozeh.ir](https://sadid.esfhozeh.ir)), serving the administrative and educational needs of the Isfahan Seminary **during that period**.
-- The system covers core business scenarios including **student transfer requests** and **oral examination registration and management**.
-- I built the system with **ASP.NET Framework** and **VB.NET**, using **SQL Server** as the backend database.
-- I managed the complete development lifecycle during this period: requirements analysis, architecture design, implementation, testing, and deployment.
-- I deployed and maintained **self-hosted Gitea** as the source code management infrastructure.
+- I independently and completely revived the Sadid system ([sadid.esfhozeh.ir](https://sadid.esfhozeh.ir)) without any interruption in service delivery — full details in the "Key Achievements" section.
+- I extensively upgraded the Education Deputy's Windows Delphi software and integrated it with the Sadid system to a very large extent.
+- I managed the complete development lifecycle: requirements analysis, architecture design, implementation, testing, and deployment.
+- I deployed and maintained self-hosted Gitea as the source code management infrastructure.
 
 ### Delphi Developer — Database-Driven Applications
 **Professional Experience** | `Over 25 years`
 
-- I have maintained and extended **database-driven Delphi applications** built with **ADO** and **SQL Server** over many years of professional work.
-- I have used **FastReport** for designing and generating reports in these Delphi applications.
-- This work has involved direct database access, query optimization, report generation, and long-term maintenance of production systems.
+- I have maintained and extended database-driven Delphi applications built with ADO and SQL Server.
+- I have used FastReport for designing and generating reports in these applications.
+- My work has included direct database access, query optimization, report generation, and long-term maintenance of production systems.
+
+### Delphi 7 Project Developer
+**Personal, Organizational, and Public Projects** | `During the Delphi 7 era`
+
+- I wrote dozens of personal, organizational, and public projects with Delphi 7, some of which are available on the web.
+- I wrote the library management and member admission software for the Chaharbagh School library of the Isfahan Seminary using Delphi 7.
+- I later adapted the Chaharbagh library software with modifications for the Zajan Rehnan library as well.
 
 ### Independent Delphi Developer & Component Publisher
 **Torry's Delphi Pages / SourceForge / Mozilla Add-ons / Softpedia** | `2005 – Present`
 
-- I have been a long-term contributor to the Delphi developer community, publishing multiple freeware components and utilities on Torry's Delphi Pages since **2005**.
-- I develop and maintain open-source projects on SourceForge, including **Hidden Capture**, which won the **SourceForge Community Choice Award**.
-- I have published two Firefox extensions on Mozilla Add-ons as a registered developer since **December 2021**.
-- I have published five Windows desktop applications on Softpedia, collectively reaching over **13,000 downloads**.
+- I have published multiple freeware components and utilities on Torry's Delphi Pages since 2005.
+- I have developed and maintained open-source projects on SourceForge, including Hidden Capture (SourceForge Community Choice Award winner).
+- I have published two Firefox extensions on Mozilla Add-ons since December 2021.
+- I have published five Windows desktop applications on Softpedia with over 13,000 combined downloads.
 
 ---
 
-## 🏆 Awards & Achievements
+## 📦 My Published Projects
 
-- **SourceForge Community Choice Award** — My open-source project **Hidden Capture** received the official "Community Choice" badge, awarded to projects that reach **10,000+ downloads** on SourceForge.
-- **20 Years of Continuous Publishing** — From my first release on Torry's Delphi Pages in **2005** to Firefox extensions in **2021**, I have maintained a continuous presence in developer communities, consistently building and sharing tools.
-- **Independent Full-Cycle Delivery** — From 2025 to 2026, I single-handedly redesigned and rebuilt a large-scale enterprise system (Sadid) while ensuring operational continuity for the organization during that period.
-- **13,000+ Combined Downloads on Softpedia** — My five published desktop applications have collectively reached over 13,000 downloads, reflecting sustained practical value delivered to users.
-
----
-
-## 📦 Published Projects
-
-### Sadid System — Isfahan Seminary
+### Sadid System Revival — Isfahan Seminary Management Center
 🔗 [sadid.esfhozeh.ir](https://sadid.esfhozeh.ir)
 
-Large-scale administrative and educational platform for the Isfahan Seminary.
+Large-scale administrative and educational platform. **My role (2025–2026):** Sole developer and architect — I made Sadid great and valuable. Full transformation details are in the "Key Achievements" section.
 
-**My role (2025–2026, nearly two years):** I was the sole developer and architect and independently owned and delivered the complete redesign and development **during this period**.
+---
+
+### Education Deputy Windows Software Upgrade & Sadid Integration
+**Period:** 2025 – 2026
+
+I extensively upgraded the Education Deputy's Delphi desktop software and integrated it with the Sadid system to a very large extent — including performance improvements, bug fixes, new features, and alignment with the Sadid architecture. This integration eliminated duplicate work and data inconsistency.
+
+---
+
+### Library Management Software for Chaharbagh School and Zajan Rehnan Library
+**Developed with Delphi 7**
+
+I wrote the library management and member admission software for the Chaharbagh School library of the Isfahan Seminary using Delphi 7. I later adapted the software with modifications for the Zajan Rehnan library as well.
 
 ---
 
 ### Hidden Capture 3.2 (SourceForge / Softpedia)
 🔗 [sourceforge.net/projects/hidden-capture](https://sourceforge.net/projects/hidden-capture/)
 
-A stealth screen capture and monitoring tool for Windows, designed to record computer activity in the user's absence. Features include hidden execution, password protection, scheduled automatic screenshots, system tray concealment, and hotkey support.
+Stealth screen capture and monitoring tool for Windows, with hidden execution, password protection, scheduled automatic screenshots, system tray concealment, and hotkey support.
 
 🏆 **Winner of the SourceForge Community Choice Award** (10,000+ downloads).
-📊 Softpedia records **7,862 downloads** for this project.
+📊 Softpedia records **7,862 downloads**.
 
-I developed this tool, and it is published under my developer name, **"Mohsen E.Davatgar."**
-
-**Skills I demonstrated:** Windows system programming, stealth/hiding techniques, process lifecycle management (run at startup), security-oriented tool development.
+I developed this tool and published it under my developer name, **"Mohsen E.Davatgar."**
 
 ---
 
 ### INI Editor 4.6 (Softpedia)
 
-A lightweight, portable tool I built for opening and modifying .INI configuration files.
-
-📊 Softpedia records **2,196 downloads**.
-
-**Skills I demonstrated:** Configuration file manipulation, file read/write operations, INI structure parsing, portable application design.
+Lightweight and portable tool for opening and modifying INI configuration files. 📊 Softpedia records **2,196 downloads**.
 
 ---
 
 ### Phoneword 3.9 (Softpedia)
 
-A simple and portable tool I built for identifying phone numbers from user-defined characters. Features a built-in QWERTY keyboard and phone keypad, real-time conversion, and portable operation without leaving registry traces.
-
-📊 Softpedia records **1,833 downloads**.
-
-**Skills I demonstrated:** String processing, UI design (custom keyboard layout), real-time transformation, portable application design.
+Simple and portable tool for identifying phone numbers from user-defined characters, with a built-in QWERTY keyboard, real-time conversion, and operation without leaving registry traces. 📊 Softpedia records **1,833 downloads**.
 
 ---
 
 ### Delphi Tips & Tricks Manager 2.0.0.1 (Softpedia)
 
-A lightweight, user-friendly application I built that gathers a large collection of Delphi programming tips and tricks. Features categorized browsing, search functionality, bookmarking, and the ability for users to add their own entries.
-
-📊 Softpedia records **604 downloads**.
-
-**Skills I demonstrated:** Knowledge-base design, categorized information architecture, search functionality, bookmarking, portable application design.
+Lightweight and user-friendly application gathering a large collection of Delphi programming tips and tricks, with categorized browsing, search, bookmarking, and user-added entries. 📊 Softpedia records **604 downloads**.
 
 ---
 
 ### Slider 1.0.0.0 Alpha (Softpedia)
 
-A lightweight tool I built that generates a collection of bitmap images that can be used to create motion effects.
-
-📊 Softpedia records **522 downloads**.
-
-**Skills I demonstrated:** Graphics/image processing, bitmap frame generation, basic animation concept implementation.
+Lightweight tool generating bitmap images for creating motion effects. 📊 Softpedia records **522 downloads**.
 
 ---
 
 ### Delphi Utilities (Torry's Delphi Pages)
 
-- **Self-Deleting Executable in Delphi** — A public-domain utility I developed, supporting a wide range of Delphi versions from D1 through DXE8.
-- **Julian to Solar Date Converter** — A unit I wrote for converting Julian dates to Solar (Iranian/Persian) dates, supporting D5–D7 (first published August 2005).
-
-**Skills I demonstrated:** Windows executable management, algorithm design (date conversion), cross-version Delphi compatibility.
+- **Self-Deleting Executable in Delphi** — Public-domain utility supporting Delphi versions D1 through DXE8.
+- **Julian to Solar Date Converter** — Unit for converting Julian dates to Solar (Iranian/Persian) dates, supporting D5–D7 (first published August 2005).
 
 ---
 
 ### Firefox Extensions (Mozilla Add-ons)
-
 🔗 [addons.mozilla.org/en-US/firefox/user/17163136](https://addons.mozilla.org/en-US/firefox/user/17163136/)
 
-- **Myket APK Direct Download** — A Firefox extension I built for downloading APK files directly from [myket.ir](https://myket.ir), with support for Firefox for Android.
-- **Cafabazaar APK Download** — A Firefox extension I built for downloading APK files directly from [cafebazaar.ir](https://cafebazaar.ir); the open-source repository is available on GitHub.
-
-**Skills I demonstrated:** JavaScript, WebExtensions API, cross-browser extension architecture, reverse engineering of Android app store APIs, network traffic analysis.
+- **Myket APK Direct Download** — Direct APK download from [myket.ir](https://myket.ir), with Firefox for Android support.
+- **Cafabazaar APK Download** — Direct APK download from [cafebazaar.ir](https://cafebazaar.ir); open-source repository available on GitHub.
 
 ---
 
-## 🎯 Areas of Expertise
+## 🎯 My Areas of Expertise
 
-- **Enterprise Application Development**: Over 25 years of hands-on Delphi development, covering desktop and enterprise application scenarios.
-- **Database-Driven Delphi Applications**: I have extensive experience maintaining and extending ADO/SQL Server applications, including report generation with FastReport.
-- **Legacy System Modernization**: I have a proven ability to independently take over and rebuild complex existing systems while ensuring business continuity.
+- **Revival of Live Systems**: I revive and rebuild complex existing systems with no interruption in service delivery.
+- **Desktop-Web Integration**: I extensively upgrade Delphi desktop software and integrate it with web platforms.
+- **Enterprise Application Development**: Over 25 years of hands-on Delphi development.
+- **Database-Driven Delphi Applications**: I maintain and extend ADO/SQL Server applications, including FastReport reporting.
+- **Legacy System Modernization**: I independently take over and rebuild complex existing systems while ensuring business continuity.
 - **Full-Stack Development**: I work across the entire stack — from database design (SQL Server) to backend logic (VB.NET/ASP.NET) to desktop clients (Delphi).
 - **Infrastructure & Tooling**: I deploy and administer self-hosted Gitea and manage Git workflows.
-- **Browser Extension Development**: I develop Firefox extensions using JavaScript and the WebExtensions API, including cross-browser compatible tools.
-- **Reverse Engineering & API Analysis**: I have practical experience reverse-engineering the APIs of Android app marketplaces (Cafebazaar, Myket) to build direct-download tools.
-- **Security & Monitoring Tools**: I have designed and built stealth monitoring and screen-capture software (Hidden Capture), demonstrating Windows system programming and security-oriented development skills.
+- **Browser Extension Development**: I develop Firefox extensions with JavaScript and the WebExtensions API.
+- **Reverse Engineering & API Analysis**: I reverse-engineer Android app marketplace APIs (Cafebazaar, Myket).
+- **Security & Monitoring Tools**: I design and build stealth monitoring and screen-capture software (Hidden Capture).
 - **System-Level Windows Programming**: I have experience with stealth execution, process lifecycle management, and configuration file manipulation.
 - **Graphics & Image Processing**: I have built tools for bitmap generation and basic image processing (Slider).
-- **Data Processing & Knowledge Management**: I have designed structured data tools (INI Editor) and knowledge-base applications (Delphi Tips & Tricks Manager).
+- **Data Processing & Knowledge Management**: I design structured data tools (INI Editor) and knowledge-base applications (Delphi Tips & Tricks Manager).
 
 ---
 
 ## 🌐 Languages
 
-- **Persian**: Native
+- **Persian**: Native — [نسخه فارسی رزومه](README_FA.md)
 - **English**: Professional working proficiency (technical reading and writing)
 
 ---
