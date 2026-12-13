@@ -1,1 +1,10 @@
 theme: jekyll-theme-cayman
+
+title: "Mohsen Eshagh Davatgar"
+description: "Senior Delphi Developer | System Architect"
+
+plugins:
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
